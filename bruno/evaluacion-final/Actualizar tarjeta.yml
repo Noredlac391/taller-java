@@ -10,9 +10,8 @@ http:
     type: json
     data: |-
       {
-          "numero": "4000123412341234",
-          "tipo": "CREDITO",
-          "limite": 5000.00
+          "tipo": "DEBITO",
+          "limite": 8000.00
       }
   auth:
     type: basic

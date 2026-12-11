@@ -9,7 +9,7 @@ http:
   auth:
     type: basic
     username: taller
-    password: taller1234
+    password: taller123
 
 settings:
   encodeUrl: true
