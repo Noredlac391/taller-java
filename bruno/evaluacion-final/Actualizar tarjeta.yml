@@ -1,0 +1,27 @@
+info:
+  name: Actualizar tarjeta
+  type: http
+  seq: 1
+
+http:
+  method: PUT
+  url: http://localhost:8081/tarjetas/1
+  body:
+    type: json
+    data: |-
+      {
+          "numero": "4000123412341234",
+          "tipo": "CREDITO",
+          "limite": 5000.00
+      }
+  auth:
+    type: basic
+    username: taller
+    password: taller123
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

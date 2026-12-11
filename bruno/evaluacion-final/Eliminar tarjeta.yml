@@ -1,0 +1,19 @@
+info:
+  name: Eliminar tarjeta
+  type: http
+  seq: 1
+
+http:
+  method: DELETE
+  url: http://localhost:8081/tarjetas/1
+  auth:
+    type: basic
+    username: taller
+    password: taller1234
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true
